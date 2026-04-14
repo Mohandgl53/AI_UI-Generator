@@ -89,8 +89,8 @@ describe('OllamaClient Error Handling', () => {
       );
     });
 
-    it('should have 60-second timeout configured', () => {
-      expect(client.timeout).toBe(60000);
+    it('should have 120-second timeout configured', () => {
+      expect(client.timeout).toBe(120000);
     });
   });
 

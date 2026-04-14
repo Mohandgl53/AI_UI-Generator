@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>UI Design Generator</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="app-container">
+        <header class="app-header">
+            <h1>UI Design Generator</h1>
+            <div class="health-status" id="healthStatus">
+                <span class="status-indicator" id="statusIndicator"></span>
+                <span class="status-text" id="statusText">Checking...</span>
+            </div>
+        </header>
+
+        <main class="main-content">
+            <div class="chat-container" id="chatContainer">
+                <!-- Messages will be dynamically inserted here -->
+            </div>
+
+            <div class="loading-indicator" id="loadingIndicator">
+                <div class="spinner"></div>
+                <span>Generating design...</span>
+            </div>
+
+            <div class="input-container">
+                <input 
+                    type="text" 
+                    id="messageInput" 
+                    class="message-input" 
+                    placeholder="Describe your UI design..."
+                    autocomplete="off"
+                />
+                <button id="submitButton" class="submit-button">Send</button>
+                <button id="clearButton" class="clear-button">Clear</button>
+            </div>
+        </main>
+    </div>
+
+    <script src="app.js"></script>
+</body>
+</html>
